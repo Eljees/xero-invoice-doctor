@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xero-invoice-doctor"
+version = "1.0.0"
+description = "Offline auditor for a Xero invoices CSV export: duplicate invoice numbers, PAID invoices with an AmountDue, AUTHORISED invoices with nothing due, AmountPaid plus AmountDue not matching Total, overdue aging, stale drafts, voided balances, missing references and currency mixing"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+xero-invoice-doctor = "xero_invoice_doctor:main_entry"
+
+[tool.setuptools]
+py-modules = ["xero_invoice_doctor"]

@@ -1,0 +1,5 @@
+InvoiceNumber,ContactName,InvoiceDate,DueDate,Status,Total,AmountDue,AmountPaid,CurrencyCode,Reference,Description,Quantity,UnitAmount,LineAmount,TaxAmount,AccountCode,TrackingName1
+INV-2001,Acme Ltd,2026-11-04,2026-12-04,AUTHORISED,230.00,230.00,0.00,NZD,PO-701,Consulting,2,100.00,200.00,30.00,200,Sales
+INV-2002,Beta Ltd,2026-12-25,2027-01-24,AUTHORISED,345.00,345.00,0.00,NZD,PO-702,Support,3,100.00,300.00,45.00,200,Support
+INV-2003,Gamma Ltd,2026-12-05,,SUBMITTED,460.00,460.00,0.00,NZD,PO-703,Setup,4,100.00,400.00,60.00,200,Sales
+INV-2004,Delta Ltd,2026-12-08,2027-01-07,AUTHORISED,575.00,575.00,0.00,NZD,PO-704,Training,5,100.00,500.00,75.00,200,Training
